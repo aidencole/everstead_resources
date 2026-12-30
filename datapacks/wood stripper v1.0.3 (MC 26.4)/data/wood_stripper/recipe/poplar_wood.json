@@ -1,0 +1,5 @@
+{
+    "type": "minecraft:stonecutting",
+    "ingredient": "minecraft:poplar_wood",
+    "result": "minecraft:stripped_poplar_wood"
+}
