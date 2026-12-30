@@ -1,0 +1,44 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"5": "item/fingers",
+		"particle": "fingers"
+	},
+	"elements": [
+		{
+			"name": "Right Arm",
+			"from": [8, 0, 7],
+			"to": [8, 4, 10],
+			"rotation": {"x": 0, "y": 90, "z": 0, "origin": [8, 2, 8.5]},
+			"faces": {
+				"north": {"uv": [10.75, 7, 10.75, 8], "texture": "#5"},
+				"east": {"uv": [10, 7, 10.75, 8], "texture": "#5"},
+				"south": {"uv": [11.5, 7, 11.5, 8], "texture": "#5"},
+				"west": {"uv": [10.75, 7, 11.5, 8], "texture": "#5"},
+				"up": {"uv": [10.75, 7, 10.75, 6.25], "texture": "#5"},
+				"down": {"uv": [10.75, 6.25, 10.75, 7], "texture": "#5"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_lefthand": {
+			"rotation": [0, 1, 0]
+		},
+		"head": {
+			"rotation": [3, 0, 0],
+			"translation": [0, 80, 0],
+			"scale": [1.99, 1.99, 1.99]
+		}
+	},
+	"groups": [
+		{
+			"name": "Right Arm",
+			"origin": [0, 22, 0],
+			"scope": 0,
+			"color": 0,
+			"children": [0]
+		}
+	]
+}
