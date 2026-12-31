@@ -1,6 +1,6 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "trophies:item/silver_trophy"
+    "model": "minecraft:item/trophies/gold_trophy"
   }
 }
