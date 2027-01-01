@@ -1,0 +1,13 @@
+{
+  "asset_id": "painting_pack:aiden_painting",
+  "width": 2,
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "text": "Aiden Painting"
+  },
+  "author": {
+    "color": "gray",
+    "text": "DarkDuckthegreat"
+  }
+}
