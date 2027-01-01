@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 104,
+    "description": "§dMy §fPaintings",
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 104
+    },
+    "min_format": 4,
+    "max_format": 104
+  }
+}
