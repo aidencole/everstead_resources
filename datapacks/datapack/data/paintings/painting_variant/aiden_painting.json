@@ -1,10 +1,10 @@
 {
-  "asset_id": "painting_pack:quin_painting",
+  "asset_id": "paintings:aiden_painting",
   "width": 2,
   "height": 2,
   "title": {
     "color": "yellow",
-    "text": "Quin Painting"
+    "text": "Aiden Painting"
   },
   "author": {
     "color": "gray",
