@@ -1,0 +1,13 @@
+{
+  "asset_id": "paintings:big_sonik_painting",
+  "width": 16,
+  "height": 16,
+  "title": {
+    "color": "yellow",
+    "text": "Big Sonik Painting"
+  },
+  "author": {
+    "color": "gray",
+    "text": "Sonik"
+  }
+}

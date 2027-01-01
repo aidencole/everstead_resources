@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "paintings:quin_painting",
+    "paintings:big_sonik_painting",
     "paintings:aiden_painting"
   ]
 }
